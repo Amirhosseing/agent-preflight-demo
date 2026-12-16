@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: preflight
-        uses: Amirhosseing/agent-preflight@v0.1.1
+        uses: Amirhosseing/agent-preflight/composite@v0
         with:
           path: .
           fail-on: none
