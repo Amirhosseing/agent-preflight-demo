@@ -25,3 +25,4 @@ jobs:
         if: always()
         with:
           sarif_file: ${{ steps.preflight.outputs.sarif-file }}
+# refreshed for Agent Preflight v0.2.1
