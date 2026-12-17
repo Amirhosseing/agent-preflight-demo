@@ -5,6 +5,6 @@ Intentionally risky AI-agent and MCP configuration for testing [Agent Preflight]
 The workflow runs Agent Preflight with `fail-on: none` so the demo stays green while publishing findings to GitHub code scanning and the step summary.
 
 ```sh
-go install github.com/Amirhosseing/agent-preflight/cmd/agent-preflight@v0.1.0
+go install github.com/Amirhosseing/agent-preflight/cmd/agent-preflight@v1.0.1
 agent-preflight check -path . -fail-on none
 ```
