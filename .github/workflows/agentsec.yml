@@ -1,0 +1,25 @@
+﻿name: AgentSec scan
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write
+  pull-requests: write
+
+jobs:
+  agentsec:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: AgentSec unified scan
+        uses: Amirhosseing/agentsec@v0.7.0
+        with:
+          path: .
+          fail-on: none
+          upload-sarif: "true"
+          comment-pr: "true"
+          verify-attestation: "true"
