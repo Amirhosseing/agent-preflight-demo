@@ -1,4 +1,4 @@
-﻿name: AgentSec scan
+name: AgentSec scan
 
 on:
   push:
@@ -9,6 +9,7 @@ permissions:
   contents: read
   security-events: write
   pull-requests: write
+  attestations: read
 
 jobs:
   agentsec:
